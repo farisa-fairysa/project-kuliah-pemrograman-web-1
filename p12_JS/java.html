@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar JavaScript</title>
+</head>
+<body>
+
+    <h2>Belajar JavaScript</h2>
+
+    <label>Masukkan Nama:</label>
+    <input type="text" id="nama" placeholder="Masukkan nama">
+    <button onclick="tampilNama()">Klik Saya</button>
+
+    <p id="hasil"></p>
+
+    <script>
+        function tampilNama() {
+
+            // Mengambil nama dari input
+            let nama = document.getElementById("nama").value;
+
+            // Jika input kosong, gunakan prompt()
+            if (nama == "") {
+                nama = prompt("Masukkan nama Anda:");
+
+                // Jika user menekan Cancel atau tidak mengisi apa pun
+                if (nama == null || nama == "") {
+                    alert("Nama belum dimasukkan!");
+                    return;
+                }
+
+                // Isi kembali input dengan hasil prompt
+                document.getElementById("nama").value = nam
+                a;
+            }
+
+            // alert()
+            alert("Halo, " + nama + "!");
+
+            // console.log()
+            console.log("Nama yang dimasukkan: " + nama);
+
+            // Menampilkan di halaman
+            document.getElementById("hasil").innerHTML =
+                "Selamat belajar JavaScript, " + nama + "!";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,324 @@
+/* ================================= */
+/* HALAMAN */
+/* ================================= */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    margin:0;
+    color:#333;
+}
+
+/* ================================= */
+/* HEADER */
+/* ================================= */
+
+header{
+    background-color:#4a90e2;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    margin:0;
+}
+
+header p{
+    margin-top:8px;
+}
+
+/* ================================= */
+/* NAVIGASI */
+/* ================================= */
+
+nav{
+    background-color:#d6eaff;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#003366;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#0077cc;
+}
+
+/* ================================= */
+/* ISI */
+/* ================================= */
+
+main{
+    width:90%;
+    margin:20px auto;
+}
+
+section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:8px;
+}
+
+h2{
+    color:#2b6cb0;
+}
+/* =========================
+   PROFIL
+   ========================= */
+
+.profil {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(74, 144, 226, 0.15);
+
+    border: 2px solid #cdeeff;
+}
+
+
+/* Judul Profil */
+
+.profil h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #4a90e2;
+}
+
+
+/* Foto */
+
+.foto {
+    display: block;
+
+    width: 160px;
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #f7b6d2;
+
+    margin: 0 auto 15px auto;
+
+    box-shadow: 0 5px 15px rgba(247, 182, 210, 0.35);
+}
+
+
+/* Nama */
+
+.profil h3 {
+    text-align: center;
+    color: #4a90e2;
+
+    margin: 10px 0 5px 0;
+
+    font-size: 24px;
+}
+
+
+/* Status */
+
+.profil .status {
+    text-align: center;
+
+    color: #666;
+
+    background-color: #eaf7ff;
+
+    width: fit-content;
+
+    margin: 0 auto 20px auto;
+
+    padding: 7px 15px;
+
+    border-radius: 20px;
+}
+
+
+/* Garis */
+
+.profil hr {
+    border: none;
+
+    border-top: 2px solid #ffd6e8;
+
+    margin: 25px 0;
+}
+
+
+/* Judul Bagian */
+
+.profil h4 {
+    color: #3d7fc1;
+
+    background: linear-gradient(
+        to right,
+        #dff4ff,
+        #ffe3ef
+    );
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   DATA MAHASISWA
+   ========================= */
+
+.data-mahasiswa {
+    text-align: center;
+
+    background-color: #f8fcff;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #cdeeff;
+}
+
+.data-mahasiswa p {
+    text-align: center;
+
+    line-height: 1.7;
+
+    margin: 7px 0;
+}
+
+
+/* =========================
+   TENTANG SAYA
+   ========================= */
+
+.tentang-saya {
+    text-align: center;
+
+    line-height: 1.7;
+
+    background-color: #fff8fb;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ffd6e8;
+}
+/* ================================= */
+/* FOTO */
+/* ================================= */
+
+img{
+    max-width:100%;
+    border-radius:8px;
+}
+
+figure{
+    text-align:center;
+}
+
+figcaption{
+    margin-top:8px;
+    font-size:14px;
+}
+
+/* ================================= */
+/* TABEL */
+/* ================================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table,
+th,
+td{
+    border:1px solid #999;
+}
+
+th{
+    background:#4a90e2;
+    color:white;
+}
+
+th,
+td{
+    padding:10px;
+    text-align:center;
+}
+
+/* ================================= */
+/* FORM */
+/* ================================= */
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #bbb;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* Radio & Checkbox */
+
+input[type=radio],
+input[type=checkbox]{
+    width:auto;
+}
+
+/* ================================= */
+/* BUTTON */
+/* ================================= */
+
+button{
+    background:#4a90e2;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:5px;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#357abd;
+}
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+footer{
+    background:#4a90e2;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}

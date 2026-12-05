@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 11 - Web Statis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>E-Commerce - Shopping Aja</h1>
+        <p>Tempat Belanja Murah dan Terpercaya</p>
+
+        <!-- Tombol Light dan Dark Mode -->
+        <button id="modeButton" onclick="ubahMode()">
+            ☀️ Light Mode
+        </button>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#produk">Product</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Banner Promosi -->
+        <section id="beranda" class="banner">
+            <h2>Selamat Datang di E-Commerce Kita</h2>
+            <p>Temukan produk pilihan dengan harga terjangkau</p>
+            <a href="#produk" class="tombol">Lihat Produk</a>
+        </section>
+
+        <!-- Daftar Produk -->
+        <section id="produk">
+            <h2>Produk Pilihan</h2>
+
+            <div class="daftar-produk">
+
+                <!-- Produk 1 -->
+                <article class="produk">
+                    <img src="img/laptop.jpg" alt="Laptop" class="gambar" width="200">
+                    <h3>Laptop</h3>
+                    <p>Laptop nyaman dipakai kapanpun</p>
+                    <p class="harga">Rp.10.000.000</p>
+                    <button type="button">Beli Sekarang</button>
+                </article>
+
+                <!-- Produk 2 -->
+                <article class="produk">
+                    <img src="img/tas.jpg" alt="Tas" class="gambar" width="200">
+                    <h3>Tas</h3>
+                    <p>Tas nyaman dipakai kapanpun</p>
+                    <p class="harga">Rp.500.000</p>
+                    <button type="button">Beli Sekarang</button>
+                </article>
+
+                <!-- Produk 3 -->
+                <article class="produk">
+                    <img src="img/sepatu.jpg" alt="Sepatu" class="gambar" width="200">
+                    <h3>Sepatu</h3>
+                    <p>Sepatu nyaman dipakai kapanpun</p>
+                    <p class="harga">Rp.1.000.000</p>
+                    <button type="button">Beli Sekarang</button>
+                </article>
+
+                <!-- Produk 4 -->
+                <article class="produk">
+                    <img src="img/kemeja.jpg" alt="Kemeja" class="gambar" width="200">
+                    <h3>Kemeja</h3>
+                    <p>Kemeja nyaman dipakai kapanpun</p>
+                    <p class="harga">Rp.300.000</p>
+                    <button type="button">Beli Sekarang</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Informasi Toko -->
+        <section id="tentang" class="tentang">
+            <h2>Tentang Kita</h2>
+            <p>Toko e-commerce kita, toko online sederhana yang dibuat untuk berbelanja dengan nyaman.</p>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="kontak">
+            <h2>Kontak</h2>
+            <p>Email: tokokita@gmail.com</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 E-Commerce Toko Kita.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

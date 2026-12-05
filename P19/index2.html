@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Example</title>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        .kotak {
+            width: 200px;
+            height: 200px;
+            background-color: greenyellow;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kotak"></div>
+    <br>
+    <button class="btnKotak">Button Kotak</button>
+
+    <!-- Toggle -->
+    <!--
+    <script>
+        $(document).ready(function () {
+            $(".btnKotak").click(function () {
+                $(".kotak").toggle();
+            });
+        });
+    </script>
+    -->
+
+    <!-- FadeOut -->
+    <!--
+    <script>
+        $(document).ready(function () {
+            $(".btnKotak").click(function () {
+                $(".kotak").fadeOut(800);
+            });
+        });
+    </script>
+    -->
+
+    <!-- FadeIn + Mouse Event -->
+    <script>
+        $(document).ready(function () {
+
+            $(".kotak").hide();
+
+            $(".btnKotak").click(function () {
+                $(".kotak").fadeIn(1000);
+                alert("Kotak di fadeIn");
+            });
+
+            $(".kotak").mouseenter(function () {
+                $(this).css("background-color", "red");
+            });
+
+            $(".kotak").mouseleave(function () {
+                $(this).css("background-color", "greenyellow");
+            });
+
+        });
+    </script>
+
+</body>
+</html>

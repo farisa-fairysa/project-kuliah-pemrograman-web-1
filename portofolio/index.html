@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio | Developer &amp; Illustrator</title>
+  <meta name="description" content="Website portofolio pribadi: proyek coding dan karya ilustrasi.">
+
+  <!-- ========== LIBRARY (CDN) ========== -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS buatan sendiri (harus setelah Bootstrap) -->
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand gradient-text" href="#home">✦ <span data-name>Nama Kamu</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Kemampuan</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+  <!-- ==================== HOME ==================== -->
+  <section id="home">
+    <div class="blob" style="width:300px;height:300px;background:var(--blue);top:10%;left:-100px"></div>
+    <div class="blob" style="width:320px;height:320px;background:var(--pink);bottom:5%;right:-100px"></div>
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7" data-aos="fade-right">
+          <p class="mb-2 fw-medium">Halo, selamat datang! 👋</p>
+          <h1 class="display-4 fw-bold">Saya <span class="gradient-text" data-name>Nama Kamu</span></h1>
+          <div class="typing-line">Saya seorang <span id="typing" class="gradient-text"></span><span class="cursor"></span></div>
+          <p class="lead mb-4" style="color:var(--muted)">Saya merangkai baris kode menjadi website dan menggoreskan imajinasi menjadi ilustrasi.</p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+            <a href="portfolio.html" class="btn btn-gradient btn-lg"><i class="bi bi-grid-fill me-2"></i>Lihat Portfolio</a>
+            <a href="#contact" class="btn btn-soft btn-lg"><i class="bi bi-envelope-heart me-2"></i>Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="150">
+          <div class="photo-frame">
+            <img data-photo alt="Foto profil">
+            <div class="chip chip-1 glass">💻 Developer</div>
+            <div class="chip chip-2 glass">🎨 Illustrator</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <h2 class="section-title">Tentang <span class="gradient-text">Saya</span></h2>
+        <p class="section-sub">Mengenal lebih dekat sosok di balik layar</p>
+      </div>
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5 text-center" data-aos="fade-right">
+          <img data-photo class="about-photo glass p-3 hover-lift" alt="Foto tentang saya">
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="glass p-4 p-md-5">
+            <!-- EDIT: biodata dan cerita -->
+            <h3 class="h4 fw-semibold">Developer yang suka menggambar</h3>
+            <div class="row my-3 small g-2">
+              <div class="col-sm-6"><i class="bi bi-person me-2"></i><span data-name>Nama Kamu</span></div>
+              <div class="col-sm-6"><i class="bi bi-geo-alt me-2"></i>Indonesia</div>
+              <div class="col-sm-6"><i class="bi bi-mortarboard me-2"></i>Mahasiswa / Freelancer</div>
+              <div class="col-sm-6"><i class="bi bi-check-circle me-2"></i>Terbuka untuk kolaborasi</div>
+            </div>
+            <div class="d-flex gap-3 mt-4">
+              <div class="icon-box flex-shrink-0"><i class="bi bi-code-slash"></i></div>
+              <p>Ketertarikan saya pada <strong>coding</strong> berawal dari rasa penasaran tentang cara sebuah website bekerja. Kini saya senang membangun tampilan web yang rapi, cepat, dan mudah digunakan.</p>
+            </div>
+            <div class="d-flex gap-3">
+              <div class="icon-box flex-shrink-0"><i class="bi bi-brush"></i></div>
+              <p class="mb-0">Di sisi lain, <strong>menggambar</strong> adalah cara saya bercerita. Dari sketsa pensil sampai ilustrasi digital, seni membantu saya merancang desain yang lebih hidup dan berkarakter.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <h2 class="section-title">Kemampuan <span class="gradient-text">Saya</span></h2>
+        <p class="section-sub">Perpaduan logika dan kreativitas</p>
+      </div>
+      <!-- Isi kartu dibuat otomatis dari CONFIG.skills -->
+      <div class="row g-4" id="skillsRow"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <h2 class="section-title">Hubungi <span class="gradient-text">Saya</span></h2>
+        <p class="section-sub">Punya ide proyek atau ingin memesan ilustrasi? Yuk ngobrol!</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="glass p-4 p-md-5 h-100">
+            <h3 class="h4 fw-semibold">Temukan saya di</h3>
+            <p style="color:var(--muted)">Klik ikon untuk membuka profil saya.</p>
+            <div class="d-flex flex-wrap gap-3" data-socials></div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <form id="contactForm" class="glass p-4 p-md-5" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="name" placeholder="Nama lengkap" autocomplete="name">
+              <div class="invalid-feedback">Nama minimal 3 karakter.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="nama@email.com" autocomplete="email">
+              <div class="invalid-feedback">Masukkan alamat email yang valid.</div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Pesan</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Tulis pesanmu..."></textarea>
+              <div class="invalid-feedback">Pesan minimal 10 karakter.</div>
+            </div>
+            <button type="submit" class="btn btn-gradient w-100"><i class="bi bi-send me-2"></i>Kirim Pesan</button>
+            <div id="formStatus" class="alert alert-info mt-3 mb-0 d-none" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="text-center">
+    <div class="container">
+      <h5 class="fw-bold gradient-text">✦ <span data-name>Nama Kamu</span></h5>
+      <div class="d-flex flex-wrap justify-content-center gap-3 my-3">
+        <a class="foot-link" href="#home">Beranda</a>
+        <a class="foot-link" href="#about">Tentang</a>
+        <a class="foot-link" href="#skills">Kemampuan</a>
+        <a class="foot-link" href="portfolio.html">Portfolio</a>
+        <a class="foot-link" href="#contact">Kontak</a>
+      </div>
+      <div class="d-flex flex-wrap justify-content-center gap-3 mb-4" data-socials></div>
+      <small>&copy; <span id="year"></span> <span data-name>Nama Kamu</span>. Semua hak dilindungi.</small>
+    </div>
+  </footer>
+
+  <a href="#home" id="toTop" class="social" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></a>
+
+  <!-- ========== LIBRARY JS (CDN) ========== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- JavaScript buatan sendiri (harus setelah library) -->
+  <script src="script.js"></script>
+
+</body>
+</html>

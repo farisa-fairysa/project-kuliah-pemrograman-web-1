@@ -1,0 +1,105 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Praktikum jQuery</title>
+
+    <!-- Library jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f2f2f2;
+        text-align: center;
+      }
+
+      h1 {
+        color: blue;
+      }
+
+      .kotak {
+        background-color: white;
+        width: 200px;
+        padding: 20px;
+        margin: 20px auto;
+        border: 1px solid black;
+      }
+
+      button {
+        padding: 10px;
+        margin: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 id="judul">Belajar jQuery</h1>
+
+    <p id="deskripsi">Ini adalah contoh website sederhana.</p>
+
+    <button id="ubah">Ubah Judul</button>
+    <button id="sembunyi">Sembunyikan</button>
+    <button id="tampil">Tampilkan</button>
+
+    <hr />
+
+    <div class="kotak">
+      <h3>Kotak 1</h3>
+      <p>Belajar HTML</p>
+    </div>
+
+    <div class="kotak">
+      <h3>Kotak 2</h3>
+      <p>Belajar CSS</p>
+    </div>
+
+    <div class="kotak">
+      <h3>Kotak 3</h3>
+      <p>Belajar JavaScript</p>
+    </div>
+
+    <hr />
+
+    <input type="text" id="nama" placeholder="Masukkan nama" />
+
+    <p id="hasil"></p>
+
+    <script>
+      // Menunggu halaman selesai dimuat
+      $(document).ready(function () {
+        // 1. Mengubah judul saat tombol diklik
+        $("#ubah").click(function () {
+          $("#judul").text("Website Berhasil Diubah!");
+        });
+
+        // 2. Menyembunyikan deskripsi
+        $("#sembunyi").click(function () {
+          $("#deskripsi").hide();
+        });
+
+        // 3. Menampilkan deskripsi
+        $("#tampil").click(function () {
+          $("#deskripsi").show();
+        });
+
+        // 4. Mengubah warna kotak saat mouse masuk
+        $(".kotak").mouseenter(function () {
+          $(this).css("background-color", "yellow");
+        });
+
+        // 5. Mengembalikan warna saat mouse keluar
+        $(".kotak").mouseleave(function () {
+          $(this).css("background-color", "white");
+        });
+
+        // 6. Menampilkan nama saat input kehilangan fokus
+        $("#nama").blur(function () {
+          var nama = $(this).val();
+
+          $("#hasil").text("Halo " + nama);
+        });
+      });
+    </script>
+  </body>
+</html>

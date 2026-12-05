@@ -1,0 +1,87 @@
+/* Mengatur seluruh halaman agar konten berada di tengah-tengah */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Memenuhi tinggi layar penuh */
+    flex-direction: column;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Mengatur kotak aplikasi nilai */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+}
+
+h2 {
+    color: #4f46e5;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Mengatur label dan input agar rapi ke bawah */
+label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #4a5568;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box; /* Agar padding tidak merusak lebar input */
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+/* Mengatur tombol */
+button {
+    width: 100%;
+    background-color: #4f46e5;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #4338ca;
+}
+
+/* Tempat menampilkan hasil kelulusan */
+#hasil {
+    margin-top: 25px;
+    padding: 10px;
+    background-color: #f8fafc;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 16px;
+    min-height: 24px;
+}

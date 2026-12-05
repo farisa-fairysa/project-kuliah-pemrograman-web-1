@@ -1,0 +1,133 @@
+/* ========== 1. VARIABEL WARNA (ubah di sini untuk ganti tema) ========== */
+:root {
+  --blue: #6cb4ee;
+  --blue-dark: #2f6fb0;
+  --blue-soft: #e3f2ff;
+  --pink: #ffafcc;
+  --pink-dark: #c2437a;
+  --pink-soft: #ffe5ef;
+  --text: #2e3a55;
+  --muted: #5f6b85;
+  --glass: rgba(255, 255, 255, .6);
+  --shadow: 0 10px 30px rgba(80, 130, 190, .15);
+  --shadow-hover: 0 18px 40px rgba(194, 67, 122, .22);
+  --radius: 24px;
+  --gradient: linear-gradient(135deg, var(--blue), var(--pink));
+}
+
+/* ========== 2. DASAR ========== */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--blue-soft) 0%, #fff 30%, var(--pink-soft) 55%, #fff 75%, var(--blue-soft) 100%);
+  overflow-x: hidden;
+}
+section { padding: 100px 0; position: relative; }
+main, footer { overflow: hidden; }
+.section-title { font-weight: 700; margin-bottom: .5rem; }
+.section-sub { color: var(--muted); margin-bottom: 3rem; }
+.gradient-text {
+  background: linear-gradient(90deg, var(--blue-dark), var(--pink-dark));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* ========== 3. GLASSMORPHISM ========== */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, .8);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.hover-lift { transition: transform .35s ease, box-shadow .35s ease; }
+.hover-lift:hover { transform: translateY(-8px) scale(1.015); box-shadow: var(--shadow-hover); }
+
+/* ========== 4. TOMBOL ========== */
+.btn { border-radius: 50px; font-weight: 500; padding: .65rem 1.5rem; transition: all .3s ease; }
+.btn-sm { padding: .4rem 1rem; }
+.btn-gradient { background: var(--gradient); border: 0; color: #1f2a44; }
+.btn-gradient:hover { color: #1f2a44; transform: translateY(-3px) scale(1.04); box-shadow: var(--shadow-hover); filter: brightness(1.05); }
+.btn-soft { background: #fff; border: 2px solid var(--blue); color: var(--blue-dark); }
+.btn-soft:hover, .btn-soft.active { background: var(--pink); border-color: var(--pink); color: #1f2a44; transform: translateY(-3px); }
+
+.social {
+  width: 46px; height: 46px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #fff; color: var(--blue-dark); font-size: 1.25rem;
+  box-shadow: var(--shadow); text-decoration: none; transition: all .3s ease;
+}
+.social:hover { background: var(--gradient); color: #1f2a44; transform: translateY(-5px) rotate(8deg) scale(1.1); }
+
+/* ========== 5. NAVBAR ========== */
+.navbar { background: rgba(255,255,255,.65); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); transition: all .3s; }
+.navbar.scrolled { background: rgba(255,255,255,.9); box-shadow: var(--shadow); }
+.navbar-brand { font-weight: 700; }
+.nav-link { font-weight: 500; color: var(--text); border-radius: 50px; padding-inline: 1rem !important; transition: .3s; }
+.nav-link:hover, .navbar-nav .nav-link.active { background: var(--pink-soft); color: var(--pink-dark) !important; }
+
+/* ========== 6. HOME ========== */
+#home { min-height: 100vh; display: flex; align-items: center; overflow: hidden; isolation: isolate; }
+.typing-line { min-height: 2.6em; font-size: clamp(1.2rem, 3vw, 1.75rem); font-weight: 600; }
+.cursor { display: inline-block; width: 3px; height: 1.1em; background: var(--pink-dark); margin-left: 3px; vertical-align: text-bottom; animation: blink .8s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+.photo-frame { position: relative; width: min(360px, 80vw); aspect-ratio: 1; margin: auto; animation: float 5s ease-in-out infinite; }
+.photo-frame::before {
+  content: ""; position: absolute; inset: -14px; background: var(--gradient);
+  border-radius: 42% 58% 55% 45% / 48% 45% 55% 52%; animation: morph 9s ease-in-out infinite;
+}
+.photo-frame img { position: relative; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 8px solid #fff; }
+.chip { position: absolute; padding: .55rem 1rem; font-weight: 600; font-size: .85rem; z-index: 2; }
+.chip-1 { top: 8%; left: -4%; }
+.chip-2 { bottom: 8%; right: -4%; }
+@keyframes float { 50% { transform: translateY(-14px); } }
+@keyframes morph { 50% { border-radius: 58% 42% 45% 55% / 52% 58% 42% 48%; transform: rotate(12deg); } }
+
+.blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .45; z-index: -1; }
+
+/* ========== 7. ABOUT ========== */
+.about-photo { width: 100%; max-width: 380px; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius); }
+.icon-box { width: 52px; height: 52px; border-radius: 16px; background: var(--gradient); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+
+/* ========== 8. SKILLS ========== */
+.progress { height: 12px; border-radius: 50px; background: var(--blue-soft); }
+.progress-bar { width: 0; border-radius: 50px; background: var(--gradient); transition: width 1.4s ease; }
+.skill-badge { display: inline-block; padding: .45rem 1rem; margin: .25rem; border-radius: 50px; background: #fff; border: 1px solid var(--pink); font-size: .85rem; transition: .3s; }
+.skill-badge:hover { background: var(--pink); transform: scale(1.1); }
+
+/* ========== 9. PORTFOLIO ========== */
+.project-card { overflow: hidden; height: 100%; display: flex; flex-direction: column; }
+.thumb { position: relative; overflow: hidden; aspect-ratio: 4/3; border: 0; padding: 0; background: var(--blue-soft); display: block; width: 100%; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.project-card:hover .thumb img { transform: scale(1.1); }
+.zoom-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(46,58,85,.45); color: #fff; font-size: 2rem; opacity: 0; transition: .3s; }
+.thumb:hover .zoom-overlay, .thumb:focus-visible .zoom-overlay { opacity: 1; }
+.tag { font-size: .75rem; background: var(--blue-soft); color: var(--blue-dark); border-radius: 50px; padding: .25rem .75rem; }
+.portfolio-item.show-anim { animation: pop .45s ease; }
+@keyframes pop { from { opacity: 0; transform: scale(.85); } }
+.modal-content { background: rgba(255,255,255,.92); border-radius: var(--radius); border: 0; }
+#modalImage { max-height: 72vh; object-fit: contain; border-radius: 16px; }
+
+/* ========== 10. CONTACT & FOOTER ========== */
+.form-control { border-radius: 16px; padding: .8rem 1rem; border: 2px solid var(--blue-soft); }
+.form-control:focus { border-color: var(--pink); box-shadow: 0 0 0 .25rem rgba(255,175,204,.35); }
+footer { background: linear-gradient(135deg, #d6ebff, #ffdbe9); padding: 50px 0 25px; }
+footer a.foot-link { color: var(--text); text-decoration: none; }
+footer a.foot-link:hover { color: var(--pink-dark); text-decoration: underline; }
+#toTop { position: fixed; right: 20px; bottom: 20px; z-index: 1000; opacity: 0; pointer-events: none; }
+#toTop.show { opacity: 1; pointer-events: auto; }
+
+/* ========== 11. RESPONSIF ========== */
+@media (max-width: 991px) {
+  #home { text-align: center; padding-top: 110px; }
+  .navbar-collapse { padding-top: .75rem; }
+}
+@media (max-width: 576px) { section { padding: 70px 0; } }
+
+/* Menghormati pengguna yang mematikan animasi */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .photo-frame, .photo-frame::before, .cursor { animation: none; }
+}

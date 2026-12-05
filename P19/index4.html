@@ -1,0 +1,135 @@
+<!doctype html>
+<html>
+<head>
+    <title>Praktikum jQuery</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body{
+            font-family:Arial;
+            background:#f2f2f2;
+            text-align:center;
+        }
+
+        h1{
+            color:blue;
+        }
+
+        .kotak{
+            background:orange;
+            width:200px;
+            padding:20px;
+            margin:20px auto;
+            border:1px solid black;
+            cursor:pointer;
+        }
+
+        button{
+            padding:10px;
+            margin:5px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 id="judul">Ini Website dengan jQuery</h1>
+
+<p id="deskripsi">Ini adalah contoh website sederhana.</p>
+
+<button id="ubah">Ubah Judul</button>
+<button id="sembunyi">Sembunyikan</button>
+<button id="tampil">Tampilkan</button>
+
+<hr>
+
+<div class="kotak">
+    <h3>Kotak 1</h3>
+    <p>Belajar HTML</p>
+</div>
+
+<div class="kotak">
+    <h3>Kotak 2</h3>
+    <p>Belajar CSS</p>
+</div>
+
+<div class="kotak">
+    <h3>Kotak 3</h3>
+    <p>Belajar JavaScript</p>
+</div>
+
+<hr>
+
+<input type="text" id="nama" placeholder="Masukkan nama">
+
+<p id="hasil"></p>
+
+<script>
+$(document).ready(function(){
+
+    // 1, 2, 3
+    $("#ubah").click(function(){
+
+        $("#judul").text("Website Berhasil Diubah!");
+
+        $("#deskripsi").text("Judul dan deskripsi telah berhasil diubah menggunakan jQuery.");
+
+        $(this).text("Judul Diubah");
+
+    });
+
+    // Menyembunyikan deskripsi
+    $("#sembunyi").click(function(){
+        $("#deskripsi").hide();
+    });
+
+    // Menampilkan deskripsi
+    $("#tampil").click(function(){
+        $("#deskripsi").show();
+    });
+
+    // 6. Fungsi bebas
+    $(".kotak").mouseenter(function(){
+        $(this).css("background-color","yellow");
+    });
+
+    $(".kotak").mouseleave(function(){
+        $(this).css("background-color","orange");
+    });
+
+    // 4. Klik salah satu kotak -> semua kotak hilang
+    $(".kotak").click(function(){
+        $(".kotak").hide();
+    });
+
+    // 5. Input nama
+    $("#nama").blur(function(){
+
+        let nama = $(this).val();
+
+        $("#hasil").text("Selamat Datang " + nama);
+
+    });
+
+    // 6. Fungsi bebas
+    $(".kotak").mouseenter(function () {
+        $(this).css({
+            "background-color": "yellow",
+            "font-weight": "bold"
+        });
+    });
+
+    $(".kotak").mouseleave(function () {
+        $(this).css({
+            "background-color": "orange",
+            "font-weight": "normal"
+        });
+    });
+
+});
+</script>
+
+</body>
+</html>

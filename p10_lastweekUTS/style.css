@@ -1,0 +1,89 @@
+/* HALAMAN */
+body {
+    font-family: Arial, sans-serif;
+    margin: 8px;
+    background-color: #f1f5f9;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 25px;
+    background-color: #2563eb;
+    border: 3px solid;
+    margin-bottom: 15px;
+}
+
+/* NAVIGASI */
+nav {
+    text-align: center;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #bbf7d0;
+    border: 3px solid;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+    margin: 20px 0;
+    background-color: #e2e8f0;
+    border: 3px dashed;
+}
+
+/* SECTION */
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fef9c3;
+    border: 3px solid;
+}
+
+/* ARTICLE */
+article {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #ffffff;
+    border: 3px solid;
+}
+
+/* FIGURE */
+figure {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #ede9fe;
+    border: 3px solid;
+}
+
+figure img {
+    width: 250px;
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+
+figcaption {
+    margin-top: 10px;
+    text-align: center;
+}
+
+video {
+    max-width: 100%;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fca5a5;
+    border: 3px solid;
+    margin-top: 20px;
+}

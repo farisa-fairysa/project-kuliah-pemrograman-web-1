@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jquery</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div>
+        <!-- Sample Paragraf -->
+         <p id="test">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+            Nulla temporibus consectetur voluptate fugiat ipsam molestias 
+            exercitationem distinctio aut dolor officiis nemo provident dicta id, 
+            culpa omnis sed cum in saepe.
+         </p>
+         <p id="testi">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+             Molestias ullam illum optio cum, ut omnis exercitationem. 
+             Illum, possimus. Maiores, adipisci impedit. 
+             Dicta amet quasi delectus ullam tempora autem unde eveniet?
+         </p>
+    </div>
+    
+    <!-- js dan jquery -->
+     <script>
+        //javascript
+        document.getElementById("test").style.backgroundColor ="yellow";
+
+        var paragraf = document.getElementsByTagName("p");
+        paragraf.innerHTML = "ini paragraf di buat dengan javascript";
+        document.getElementById("test"),after(paragraf);
+
+        //jquery
+        $("#testi").css
+        ("background-color", "yellow");
+     </script>
+</body>
+</html>

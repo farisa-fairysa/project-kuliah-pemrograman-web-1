@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> Foto dan Video Halaman Web </h1>
+        <p> Pada halaman ini kita akan belajar menampilkan foto dan video menggunakan HTML </p>
+    </header>
+    <hr>
+
+    <!-- Foto -->
+     <section> 
+        <h2> 1. Menampilkan Foto </h2>
+        <p> Foto pada halaman web dapat menggunakan tag &lt;img&gt; </p>
+
+        <img src="image/VEYY & FEYY.png" alt="veyyfeyy">
+     </section>
+
+     <!-- Foto dengan Ukuran -->
+      <section>
+        <h2> 2. Foto dengan Ukuran </h2>
+        <p> Ukuran pada foto dapat diatur dengan atribut width dan height </p>
+        <img src="image/VEYY & FEYY.png" alt="veyyfeyy" width="400" height="300">
+      </section>
+
+      <!-- Foto dengan Link -->
+       <section>
+        <h2> Foto dengan Link </h2>
+        <p> Foto juga dapat digabungkan dengan tag link, silahkan klik foto berikut. </p>
+        
+        <!-- tag nya a -->
+        <a href="https://www.roblox.com/id" target="_blank">
+            <img src="image/ROBLOX.png" alt="foto link" width="200">
+        </a>
+       </section>
+
+       <!-- Video -->
+        <section> 
+            <h2> 4. Video </h2>
+            <p> Video dapat ditampilkan menggunakan tag &lt;video&gt; </p>
+
+            <video width="500" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <!-- Video Autoplay -->
+         <section>
+            <h2> 5. Video Autoplay </h2>
+            <video width="500" Controls autoplay muted>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+         </section>
+
+          <!-- Video dari Youtube -->
+           <h2> Video dari Youtube </h2>
+           
+           <!-- tag nya iframe -->
+           <iframe width="420" height="315" src="https://www.youtube.com/embed/R5BJ3wkHFNY"
+           title="Video Youtube" allowfullscreen></iframe>
+</body>
+</html>

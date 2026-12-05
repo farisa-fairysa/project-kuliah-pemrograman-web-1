@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <!-- ===================================== -->
+    <!-- PENGATURAN HALAMAN -->
+    <!-- ===================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Pendaftaran Mahasiswa</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- HEADER -->
+    <!-- ===================================== -->
+
+    <header>
+
+        <h1>Portal Mahasiswa Sistem Informasi</h1>
+
+        <p>Formulir Pendaftaran Mahasiswa</p>
+
+    </header>
+
+    <!-- ===================================== -->
+    <!-- NAVIGASI -->
+    <!-- ===================================== -->
+
+    <nav>
+
+        <a href="index.html">Beranda</a>
+
+        <a href="profil.html">Profil</a>
+
+        <a href="akademik.html">Akademik</a>
+
+        <a href="galeri.html">Galeri</a>
+
+        <a href="pendaftaran.html">Pendaftaran</a>
+
+        <a href="kontak.html">Kontak</a>
+
+    </nav>
+
+    <!-- ===================================== -->
+    <!-- ISI WEBSITE -->
+    <!-- ===================================== -->
+
+    <main>
+
+        <section class="form-container">
+
+            <h2>Formulir Pendaftaran</h2>
+
+            <form>
+
+                <!-- Nama -->
+
+                <label>Nama Lengkap</label>
+
+                <input
+                    type="text"
+                    placeholder="Masukkan nama lengkap"
+                    required>
+
+                <!-- NIM -->
+
+                <label>NIM</label>
+
+                <input
+                    type="text"
+                    placeholder="Masukkan NIM"
+                    required>
+
+                <!-- Email -->
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    placeholder="Masukkan email"
+                    required>
+
+                <!-- Password -->
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    placeholder="Masukkan password">
+
+                <!-- Jenis Kelamin -->
+
+                <label>Jenis Kelamin</label>
+
+                <input type="radio" name="jk"> Laki-laki
+
+                <input type="radio" name="jk"> Perempuan
+
+                <br><br>
+
+                <!-- Program Studi -->
+
+                <label>Program Studi</label>
+
+                <select>
+
+                    <option>-- Pilih Program Studi --</option>
+
+                    <option>Sistem Informasi</option>
+
+                    <option>Teknik Informatika</option>
+
+                    <option>Teknik Industri</option>
+
+                    <option>Manajemen</option>
+
+                </select>
+
+                <!-- Hobi -->
+
+                <label>Hobi</label>
+
+                <input type="checkbox"> Membaca
+
+                <input type="checkbox"> Bermain Game
+
+                <input type="checkbox"> Ngoding
+
+                <input type="checkbox"> Olahraga
+
+                <br><br>
+
+                <!-- Umur -->
+
+                <label>Umur</label>
+
+                <input
+                    type="number"
+                    min="17"
+                    max="40">
+
+                <!-- Tanggal Lahir -->
+
+                <label>Tanggal Lahir</label>
+
+                <input type="date">
+
+                <!-- Jam Pendaftaran -->
+
+                <label>Jam Pendaftaran</label>
+
+                <input type="time">
+
+                <!-- Alamat -->
+
+                <label>Alamat Lengkap</label>
+
+                <textarea
+                    rows="5"
+                    placeholder="Masukkan alamat lengkap"></textarea>
+
+                <!-- Tombol -->
+
+                <button type="submit">
+
+                    Daftar
+
+                </button>
+
+                <button type="reset">
+
+                    Reset
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ===================================== -->
+    <!-- FOOTER -->
+    <!-- ===================================== -->
+
+    <footer>
+
+        <p>
+
+            &copy; 2026 Portal Mahasiswa Sistem Informasi
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

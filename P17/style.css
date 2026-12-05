@@ -1,0 +1,195 @@
+/* PENGATURAN DASAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgba(255, 255, 255, 0.722);
+    color: black;
+    transition: 0.4s;
+}
+
+/* HEADER */
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+/* TOMBOL LIGHT DARK MODE */
+#modeButton {
+    background-color: orange;
+    color: black;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#modeButton:hover {
+    background-color: darkorange;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #24577a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* KONTEN UTAMA */
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.banner {
+    background-color: rgb(254, 183, 195);
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: #24577a;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.tombol:hover {
+    background-color: #a2b9eb;
+}
+
+/* DAFTAR PRODUK */
+.daftar-produk {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.produk {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px gray;
+}
+
+.produk img {
+    width: 100%;
+    max-width: 200px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.harga {
+    color: rgb(59, 137, 255);
+    font-weight: bold;
+}
+
+.produk button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* TENTANG DAN KONTAK */
+.tentang,
+.kontak {
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 35px;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+body.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+/* HEADER DARK MODE */
+body.dark-mode header {
+    background-color: #111;
+    color: white;
+}
+
+/* NAVBAR DARK MODE */
+body.dark-mode nav {
+    background-color: #333;
+}
+
+/* MAIN DARK MODE */
+body.dark-mode main {
+    color: white;
+}
+
+/* BANNER DARK MODE */
+body.dark-mode .banner {
+    background-color: #444;
+    color: white;
+}
+
+/* PRODUK DARK MODE */
+body.dark-mode .produk {
+    background-color: #333;
+    color: white;
+    box-shadow: 0 2px 8px black;
+}
+
+/* HARGA DARK MODE */
+body.dark-mode .harga {
+    color: #93c5fd;
+}
+
+/* TENTANG DAN KONTAK DARK MODE */
+body.dark-mode .tentang,
+body.dark-mode .kontak {
+    background-color: #333;
+    color: white;
+}
+
+/* FOOTER DARK MODE */
+body.dark-mode footer {
+    background-color: #111;
+    color: white;
+}

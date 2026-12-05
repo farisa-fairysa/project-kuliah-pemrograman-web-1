@@ -1,0 +1,180 @@
+/* ========================= */
+/* PENGATURAN DASAR */
+/* ========================= */
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f7fbff;
+    color:#444;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header{
+    background:linear-gradient(to right,#b9e5ff,#ffd9ec);
+    text-align:center;
+    padding:30px;
+    color:#2c4d6b;
+}
+
+header h1{
+    margin:0;
+}
+
+header p{
+    margin-top:10px;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+nav{
+    background:#ffffff;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a{
+    color:#4d8ccf;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff8db8;
+}
+
+/* ========================= */
+/* MAIN */
+/* ========================= */
+
+main{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ========================= */
+/* BANNER */
+/* ========================= */
+
+.banner{
+    background:white;
+    border-radius:20px;
+    text-align:center;
+    padding:50px 20px;
+    margin-bottom:35px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.banner h2{
+    color:#5b8fd1;
+}
+
+.banner p{
+    color:#666;
+}
+
+/* ========================= */
+/* TOMBOL */
+/* ========================= */
+
+.tombol{
+    display:inline-block;
+    margin-top:15px;
+    background:#8fc9ff;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.tombol:hover{
+    background:#ff9fc5;
+}
+
+/* ========================= */
+/* DAFTAR PRODUK */
+/* ========================= */
+
+.daftar-produk{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* ========================= */
+/* KARTU PRODUK */
+/* ========================= */
+
+.produk{
+    background:white;
+    border-radius:15px;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+.produk img{
+    width:100%;
+    border-radius:10px;
+}
+
+.produk h3{
+    color:#4d8ccf;
+}
+
+.harga{
+    color:#ff69a6;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.produk button{
+    background:#8fc9ff;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.produk button:hover{
+    background:#ff9fc5;
+}
+
+/* ========================= */
+/* TENTANG & KONTAK */
+/* ========================= */
+
+.tentang,
+.kontak{
+    margin-top:35px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    margin-top:40px;
+    background:#b9e5ff;
+    text-align:center;
+    padding:18px;
+    color:#355a7c;
+}
